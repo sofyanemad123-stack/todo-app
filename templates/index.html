@@ -2,28 +2,38 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Todo App</title>
+    <title>Todo App | Organize Your Daily Tasks</title>
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="description"
+        content="A simple and beautiful Todo App to organize your daily tasks.">
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
 
 </head>
 
-
 <body>
+
+<div class="overlay">
 
 <div class="container">
 
-    <h1>My Todo List</h1>
+    <h1>📝 Todo App</h1>
+
+    <p class="subtitle">
+        Organize your daily tasks easily
+    </p>
 
     <div class="input-box">
 
-        <input 
-        type="text" 
-        id="taskInput" 
-        placeholder="Add a new task..."
+        <input
+            id="taskInput"
+            type="text"
+            placeholder="Enter your task..."
         >
 
         <button onclick="addTask()">
@@ -32,12 +42,11 @@
 
     </div>
 
-
     <ul id="taskList"></ul>
-
 
 </div>
 
+</div>
 
 <script src="{{ url_for('static', filename='script.js') }}"></script>
 

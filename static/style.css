@@ -2,52 +2,36 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial,Helvetica,sans-serif;
+    font-family:'Poppins',sans-serif;
 }
 
 body{
 
-    background-image:url("https://images.unsplash.com/photo-1517842645767-c639042777db?w=1600");
-
-    background-size:cover;
-
-    background-position:center;
-
-    background-repeat:no-repeat;
-
-    min-height:100vh;
-
-}
-
-.overlay{
-
-    width:100%;
-
-    min-height:100vh;
-
-    background:rgba(0,0,0,.45);
+    height:100vh;
 
     display:flex;
-
     justify-content:center;
-
     align-items:center;
+
+    background-image:url("/static/background.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
 
 }
 
 .container{
 
-    width:430px;
+    width:700px;
+    max-width:90%;
 
-    background:rgba(255,255,255,.92);
+    background:white;
 
-    padding:35px;
+    padding:40px;
 
-    border-radius:18px;
+    border-radius:25px;
 
-    backdrop-filter:blur(12px);
-
-    box-shadow:0 15px 40px rgba(0,0,0,.35);
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
 
 }
 
@@ -55,19 +39,11 @@ h1{
 
     text-align:center;
 
+    font-size:60px;
+
+    margin-bottom:35px;
+
     color:#222;
-
-    margin-bottom:10px;
-
-}
-
-.subtitle{
-
-    text-align:center;
-
-    color:#666;
-
-    margin-bottom:25px;
 
 }
 
@@ -75,53 +51,57 @@ h1{
 
     display:flex;
 
-    gap:10px;
+    gap:15px;
 
-    margin-bottom:25px;
+    margin-bottom:30px;
 
 }
 
-.input-box input{
+#taskInput{
 
     flex:1;
 
-    padding:14px;
+    height:70px;
 
     border:none;
 
     outline:none;
 
-    border-radius:10px;
+    border-radius:15px;
 
-    background:#eee;
+    padding:20px;
 
-    font-size:16px;
+    font-size:25px;
+
+    background:#f4f4f4;
 
 }
 
-.input-box button{
+button{
 
-    padding:14px 22px;
+    width:150px;
 
     border:none;
 
-    border-radius:10px;
+    border-radius:15px;
 
-    cursor:pointer;
-
-    background:#2f80ed;
+    background:#3f7cff;
 
     color:white;
 
-    font-size:16px;
+    font-size:26px;
+
+    cursor:pointer;
 
     transition:.3s;
 
 }
 
-.input-box button:hover{
+button:hover{
 
-    background:#1463c4;
+    background:#245ee6;
+
+    transform:scale(1.05);
 
 }
 
@@ -133,13 +113,13 @@ h1{
 
 #taskList li{
 
-    background:white;
+    background:#f5f5f5;
 
-    margin-bottom:12px;
+    margin-bottom:15px;
 
-    padding:14px;
+    border-radius:15px;
 
-    border-radius:10px;
+    padding:20px;
 
     display:flex;
 
@@ -147,7 +127,27 @@ h1{
 
     align-items:center;
 
-    box-shadow:0 3px 8px rgba(0,0,0,.1);
+    font-size:22px;
+
+}
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.actions button{
+
+    width:45px;
+
+    height:45px;
+
+    font-size:20px;
+
+    border-radius:10px;
 
 }
 
@@ -156,27 +156,5 @@ h1{
     text-decoration:line-through;
 
     color:gray;
-
-}
-
-.delete{
-
-    background:red;
-
-    color:white;
-
-    border:none;
-
-    padding:8px 12px;
-
-    border-radius:8px;
-
-    cursor:pointer;
-
-}
-
-.delete:hover{
-
-    background:#c70000;
 
 }

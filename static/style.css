@@ -14,7 +14,7 @@ body{
     align-items:center;
 
     /* الخلفية */
-    background-image:url("/static/background.jpg");
+    background:red;
     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
